@@ -8,12 +8,11 @@ Our best work starts after dusk, so the lab is named for the hour. Each project 
 
 - **[Timebase](https://timebase.me)** · Visualize and plan across time zones. · [code](https://github.com/timebaseapp)
 - **[Outage Observer](https://outage.observer)** · Live status for providers in your stack. · [code](https://github.com/duskresearch/outage-observer)
-- **[Foogl](https://foo.gl)** · A link shortener you host yourself, on your own domain. · [code](https://github.com/duskresearch/foogl)
-- **[Formweh](https://formweh.com)** · Forms, waitlists, and surveys made easy to self-host. · [code](https://github.com/duskresearch/formweh)
+- **[Primitives](https://primitiv.es)** · Instruments for the fundamentals of design. · [code](https://github.com/duskresearch/primitives)
 
 ### Nearly there
 
-- **[Primitives](https://primitiv.es)** · Instruments for the fundamentals of design. · [code](https://github.com/duskresearch/primitives)
+- **[Amodal](https://amodal.co)** · Your coding agents, working together.
 - **[Intuitive Software](https://intuitive.software)** · Build and own the tools you need.
 
 ### Exploring
@@ -25,6 +24,8 @@ Our best work starts after dusk, so the lab is named for the hour. Each project 
 
 ### Evolved
 
+- **[Foogl](https://foo.gl)** · A link shortener you host yourself, on your own domain. · [code](https://github.com/duskresearch/foogl) · Evolved into the Links module of [Intuitive Software](https://intuitive.software).
+- **[Formweh](https://formweh.com)** · Forms, waitlists, and surveys made easy to self-host. · [code](https://github.com/duskresearch/formweh) · Evolved into the Forms, Waitlist and Surveys modules of [Intuitive Software](https://intuitive.software).
 - **[Pasture](https://pasture.sh)** · An iOS app for Ollama that became Shio.
 
 <br>
