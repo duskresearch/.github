@@ -25,7 +25,7 @@ Our best work starts after dusk, so the lab is named for the hour. Each project 
 ### Evolved
 
 - **[Foogl](https://foo.gl)** · A link shortener you host yourself, on your own domain. · [code](https://github.com/duskresearch/foogl) · Evolved into the Links module of [Intuitive Software](https://intuitive.software).
-- **[Formweh](https://formweh.com)** · Forms, waitlists, and surveys made easy to self-host. · [code](https://github.com/duskresearch/formweh) · Evolved into the Forms, Waitlist and Surveys modules of [Intuitive Software](https://intuitive.software).
+- **[Formweh](https://formweh.com)** · Forms, waitlists, and surveys made easy to self-host. · [code](https://github.com/duskresearch/formweh) · Evolved into the Forms module of [Intuitive Software](https://intuitive.software).
 - **[Pasture](https://pasture.sh)** · An iOS app for Ollama that became Shio.
 
 <br>
