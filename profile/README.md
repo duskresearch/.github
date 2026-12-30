@@ -6,9 +6,9 @@ Our best work starts after dusk, so the lab is named for the hour. Each project 
 
 ### Live
 
+- **[Primitives](https://primitiv.es)** · A visual encyclopedia of how things work. · [code](https://github.com/duskresearch/primitives)
 - **[Timebase](https://timebase.me)** · Visualize and plan across time zones. · [code](https://github.com/timebaseapp)
 - **[Outage Observer](https://outage.observer)** · Live status for providers in your stack. · [code](https://github.com/duskresearch/outage-observer)
-- **[Primitives](https://primitiv.es)** · Instruments for the fundamentals of design. · [code](https://github.com/duskresearch/primitives)
 
 ### Nearly there
 
